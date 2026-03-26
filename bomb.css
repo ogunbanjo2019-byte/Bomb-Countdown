@@ -1,0 +1,89 @@
+body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Courier New', monospace;
+    }
+
+    .bomb-box {
+      background-color: blue;
+      border-radius: 16px;
+      padding: 40px 60px;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(255, 50, 50, 0.4);
+    }
+
+    .title {
+      color: white;
+      font-size: 40px;
+      
+    }
+
+    .timer {
+      font-size: 90px;
+      color: white;
+      font-weight: bold;
+      letter-spacing: 6px;
+      margin: 20px 0;
+      text-shadow: 0 0 20px rgba(255, 120, 120, 0.8);
+    }
+
+  
+    .buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+    }
+
+    button {
+      padding: 12px 28px;
+      font-size: 16px;
+      font-family: 'Courier New', monospace;
+      font-weight: bold;
+      letter-spacing: 2px;
+      border: 2px solid;
+      border-radius: 8px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    #startBtn {
+      background-color: transparent;
+      color: #33ff77;
+      border-color: #33ff77;
+    }
+    #startBtn:hover {
+      background-color: #33ff77;
+      color: #111;
+    }
+
+    #stopBtn {
+      background-color: transparent;
+      color: #ffdd33;
+      border-color: #ffdd33;
+    }
+    #stopBtn:hover {
+      background-color: #ffdd33;
+      color: #111;
+    }
+
+    #resetBtn {
+      background-color: transparent;
+      color: #aaaaaa;
+      border-color: #aaaaaa;
+    }
+    #resetBtn:hover {
+      background-color: #aaaaaa;
+      color: #111;
+    }
+
+    .boom {
+      font-size: 28px;
+      color: #ff3333;
+      letter-spacing: 4px;
+      margin-top: 16px;
+      display: none;
+    }
